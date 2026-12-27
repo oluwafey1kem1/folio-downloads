@@ -5,7 +5,7 @@
 A personal finance app for Android that keeps your records on your phone. Track spending, income, budgets and subscriptions, and
 see what is due on a paper calendar whose pages turn.
 
-**Public test version 3.1** · Android 10 or later · Free, no account, no ads
+**Public test version 3.2** · Android 10 or later · Free, no account, no ads
 
 ### [⬇ Download Folio.apk](https://github.com/oluwafey1kem1/folio-downloads/releases/latest/download/Folio.apk)
 
@@ -30,6 +30,7 @@ see what is due on a paper calendar whose pages turn.
 - **Calendar** of what is due and what was spent
 - **Insights**: six months side by side, and payments that seem to repeat
 - **Currencies**: naira by default. Amounts convert with daily reference rates, and also work offline
+- **Updates**: Folio tells you when there is a new version, and installs it when you tap Update
 - **Three looks**: Solid, Frosted Glass and Liquid Glass, and two home screen widgets
 
 ## What is experimental
@@ -49,12 +50,12 @@ see what is due on a paper calendar whose pages turn.
 
 ## Privacy
 
-Your records stay on your phone. Statements are read on the phone and never uploaded. Folio goes online only for exchange rates, which
-send nothing about you. [Details](PRIVACY.md)
+Your records stay on your phone. Statements are read on the phone and never uploaded. Folio goes online only for exchange rates and
+to look for newer versions, which send nothing about you. [Details](PRIVACY.md)
 
 ## Is this download genuine?
 
-Each release lists a SHA-256 checksum, and every version is signed with the same key. [How to check](docs/VERIFY.md)
+Each release lists a SHA-256 checksum, and Android accepts an update only if it is signed with Folio's key. [How to check](docs/VERIFY.md)
 
 ---
 

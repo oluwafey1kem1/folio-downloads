@@ -7,7 +7,7 @@ You need a phone with Android 10 or later and about 100 MB free. Folio is not on
 2. Open **Folio.apk** from the download notice, or from your Files app under Downloads.
 3. Android asks to allow installs from that app. Tap **Settings**, turn on **Allow from this source**, and go back.
 4. Tap **Install**, then **Open**.
-5. Turn **Allow from this source** off again. Folio does not need it.
+5. Turn **Allow from this source** off again. Folio's own updates have a separate switch.
 
 ## If it will not install
 
@@ -20,9 +20,12 @@ You need a phone with Android 10 or later and about 100 MB free. Folio is not on
 
 ## Updating
 
-Download the new version and install it over the old one. Your records stay. **Do not uninstall first.**
+From version 3.2, Folio says on Overview when there is a new version. Tap it, then **Update**. The first time, Android asks you to allow
+updates from Folio. Folio closes while it updates, and a notification brings you back. Settings > Updates has a check of your own.
 
-To hear about new versions, open this page while signed in to GitHub and choose **Watch > Custom > Releases**.
+With an older version, download the new one and install it over the old one.
+
+Your records stay either way. **Do not uninstall first.**
 
 ## Removing it
 

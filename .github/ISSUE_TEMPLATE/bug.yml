@@ -20,7 +20,7 @@ body:
     validations: { required: true }
   - type: input
     id: version
-    attributes: { label: Folio version, description: "Android Settings > Apps > Folio, at the bottom", placeholder: "3.1" }
+    attributes: { label: Folio version, description: "Android Settings > Apps > Folio, at the bottom", placeholder: "3.2" }
     validations: { required: true }
   - type: input
     id: statement

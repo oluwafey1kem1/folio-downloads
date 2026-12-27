@@ -27,16 +27,22 @@ sha256sum Folio.apk
 
 ## The signature
 
-Every version is signed with the same key. With the Android SDK installed:
+With the Android SDK installed:
 
 ```bash
 apksigner verify --print-certs Folio.apk
 ```
 
-The certificate SHA-256 must be:
+It lists two certificates. The SHA-256 for Android 13 and newer must be:
 
 ```
-ae63947a5cc79e6be56be50e81037712b083a55c326665d2fd35ed2a12415d34
+db253f2c2ba5c364a2fddb578257116446f76a488420708568ca88cf540dcc32
+```
+
+and for older versions of Android:
+
+```
+e5dbde4bdae7d116c31454dc4f897ba874eeb78631d321103304d847a621d863
 ```
 
 Android checks this too: it refuses an update signed by anyone else.
