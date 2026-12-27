@@ -1,0 +1,37 @@
+name: Something is broken
+description: A crash, a wrong total, a misread statement
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This report is public.** Do not attach a bank statement. Cover names, account numbers and real amounts in screenshots."
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to make it happen again, placeholder: "1. Open ...\n2. Tap ..." }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: Phone and Android version, placeholder: "Tecno Camon 30, Android 14" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Folio version, description: "Android Settings > Apps > Folio, at the bottom", placeholder: "3.1" }
+    validations: { required: true }
+  - type: input
+    id: statement
+    attributes: { label: "For statements: bank and file type", placeholder: "GTBank, PDF" }
+  - type: textarea
+    id: more
+    attributes: { label: Screenshots or anything else }
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Privacy
+      options:
+        - label: I have removed personal and financial details from this report.
+          required: true

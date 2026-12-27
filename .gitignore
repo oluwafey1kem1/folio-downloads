@@ -1,0 +1,13 @@
+# This repository is for the public. No source, keys or APKs in Git: APKs belong in Releases.
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+.env*
+*.kt
+*.kts
+*.mjs
+.DS_Store
